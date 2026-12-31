@@ -1,6 +1,9 @@
 --extra-index-url https://download.pytorch.org/whl/cpu
 torch==2.6.0+cpu
-streamlit>=1.45,<2
-pandas>=2.2,<3
+streamlit==1.69.0
 sentence-transformers==3.4.1
 transformers==4.48.3
+rank-bm25==0.2.2
+numpy>=1.26,<3
+pandas>=2.2,<3
+altair==6.4.0

@@ -1,0 +1,767 @@
+[
+  {
+    "id_query": "Q01",
+    "query": "Kapan Timnas Indonesia melawan Yordania di FIFA Matchday November 2026?",
+    "metode": "BM25",
+    "top_5": [
+      "D11",
+      "D99",
+      "D143",
+      "D146",
+      "D57"
+    ],
+    "dokumen_relevan": [
+      "D57",
+      "D99",
+      "D143"
+    ],
+    "precision": 0.6,
+    "recall": 1.0,
+    "skor_top_5": [
+      28.022722385226498,
+      26.858684963718236,
+      25.63566530863752,
+      24.63436181252844,
+      19.666782576623284
+    ]
+  },
+  {
+    "id_query": "Q01",
+    "query": "Kapan Timnas Indonesia melawan Yordania di FIFA Matchday November 2026?",
+    "metode": "Semantic Search",
+    "top_5": [
+      "D143",
+      "D99",
+      "D146",
+      "D11",
+      "D3"
+    ],
+    "dokumen_relevan": [
+      "D57",
+      "D99",
+      "D143"
+    ],
+    "precision": 0.4,
+    "recall": 0.6666666666666666,
+    "skor_top_5": [
+      0.8724409341812134,
+      0.855959951877594,
+      0.8474526405334473,
+      0.7807526588439941,
+      0.7475957274436951
+    ]
+  },
+  {
+    "id_query": "Q01",
+    "query": "Kapan Timnas Indonesia melawan Yordania di FIFA Matchday November 2026?",
+    "metode": "Hybrid Search",
+    "top_5": [
+      "D143",
+      "D99",
+      "D11",
+      "D146",
+      "D3"
+    ],
+    "dokumen_relevan": [
+      "D57",
+      "D99",
+      "D143"
+    ],
+    "precision": 0.4,
+    "recall": 0.6666666666666666,
+    "skor_top_5": [
+      0.032266458495966696,
+      0.03225806451612903,
+      0.032018442622950824,
+      0.03149801587301587,
+      0.029083245521601686
+    ]
+  },
+  {
+    "id_query": "Q02",
+    "query": "Berapa skor akhir laga Persib Bandung melawan Dewa United pada 11 Oktober 2026?",
+    "metode": "BM25",
+    "top_5": [
+      "D91",
+      "D32",
+      "D129",
+      "D122",
+      "D110"
+    ],
+    "dokumen_relevan": [
+      "D129",
+      "D135",
+      "D136",
+      "D139"
+    ],
+    "precision": 0.2,
+    "recall": 0.25,
+    "skor_top_5": [
+      18.170276081622184,
+      17.960051663216188,
+      16.27754178230664,
+      15.315952454761195,
+      14.602480842098306
+    ]
+  },
+  {
+    "id_query": "Q02",
+    "query": "Berapa skor akhir laga Persib Bandung melawan Dewa United pada 11 Oktober 2026?",
+    "metode": "Semantic Search",
+    "top_5": [
+      "D129",
+      "D135",
+      "D117",
+      "D95",
+      "D104"
+    ],
+    "dokumen_relevan": [
+      "D129",
+      "D135",
+      "D136",
+      "D139"
+    ],
+    "precision": 0.4,
+    "recall": 0.5,
+    "skor_top_5": [
+      0.7119330167770386,
+      0.7077299356460571,
+      0.6915316581726074,
+      0.6870835423469543,
+      0.6834250688552856
+    ]
+  },
+  {
+    "id_query": "Q02",
+    "query": "Berapa skor akhir laga Persib Bandung melawan Dewa United pada 11 Oktober 2026?",
+    "metode": "Hybrid Search",
+    "top_5": [
+      "D129",
+      "D135",
+      "D95",
+      "D136",
+      "D104"
+    ],
+    "dokumen_relevan": [
+      "D129",
+      "D135",
+      "D136",
+      "D139"
+    ],
+    "precision": 0.6,
+    "recall": 0.75,
+    "skor_top_5": [
+      0.032266458495966696,
+      0.030834914611005692,
+      0.030117753623188408,
+      0.03007688828584351,
+      0.02967032967032967
+    ]
+  },
+  {
+    "id_query": "Q03",
+    "query": "Berapa skor akhir Indonesia U-17 putri melawan Singapura di kualifikasi Piala Asia U-17 Putri 2027?",
+    "metode": "BM25",
+    "top_5": [
+      "D130",
+      "D34",
+      "D132",
+      "D44",
+      "D63"
+    ],
+    "dokumen_relevan": [
+      "D130",
+      "D132"
+    ],
+    "precision": 0.4,
+    "recall": 1.0,
+    "skor_top_5": [
+      54.711497234367734,
+      52.98459531696977,
+      51.07825135102921,
+      50.62463431682888,
+      38.68170242090045
+    ]
+  },
+  {
+    "id_query": "Q03",
+    "query": "Berapa skor akhir Indonesia U-17 putri melawan Singapura di kualifikasi Piala Asia U-17 Putri 2027?",
+    "metode": "Semantic Search",
+    "top_5": [
+      "D130",
+      "D44",
+      "D132",
+      "D34",
+      "D72"
+    ],
+    "dokumen_relevan": [
+      "D130",
+      "D132"
+    ],
+    "precision": 0.4,
+    "recall": 1.0,
+    "skor_top_5": [
+      0.8649557828903198,
+      0.8202528953552246,
+      0.7845707535743713,
+      0.7339537143707275,
+      0.7162472009658813
+    ]
+  },
+  {
+    "id_query": "Q03",
+    "query": "Berapa skor akhir Indonesia U-17 putri melawan Singapura di kualifikasi Piala Asia U-17 Putri 2027?",
+    "metode": "Hybrid Search",
+    "top_5": [
+      "D130",
+      "D34",
+      "D44",
+      "D132",
+      "D26"
+    ],
+    "dokumen_relevan": [
+      "D130",
+      "D132"
+    ],
+    "precision": 0.4,
+    "recall": 1.0,
+    "skor_top_5": [
+      0.03278688524590164,
+      0.031754032258064516,
+      0.031754032258064516,
+      0.031746031746031744,
+      0.030303030303030304
+    ]
+  },
+  {
+    "id_query": "Q04",
+    "query": "Siapa lawan Persebaya di fase grup League Cup 2026/2027?",
+    "metode": "BM25",
+    "top_5": [
+      "D37",
+      "D20",
+      "D48",
+      "D38",
+      "D94"
+    ],
+    "dokumen_relevan": [
+      "D37"
+    ],
+    "precision": 0.2,
+    "recall": 1.0,
+    "skor_top_5": [
+      20.20820211340685,
+      18.020371271993042,
+      15.604133356026582,
+      14.640667573317835,
+      14.315847610705486
+    ]
+  },
+  {
+    "id_query": "Q04",
+    "query": "Siapa lawan Persebaya di fase grup League Cup 2026/2027?",
+    "metode": "Semantic Search",
+    "top_5": [
+      "D94",
+      "D15",
+      "D37",
+      "D48",
+      "D144"
+    ],
+    "dokumen_relevan": [
+      "D37"
+    ],
+    "precision": 0.2,
+    "recall": 1.0,
+    "skor_top_5": [
+      0.7149537801742554,
+      0.7016481161117554,
+      0.6841517686843872,
+      0.6811934113502502,
+      0.6688735485076904
+    ]
+  },
+  {
+    "id_query": "Q04",
+    "query": "Siapa lawan Persebaya di fase grup League Cup 2026/2027?",
+    "metode": "Hybrid Search",
+    "top_5": [
+      "D37",
+      "D94",
+      "D48",
+      "D15",
+      "D20"
+    ],
+    "dokumen_relevan": [
+      "D37"
+    ],
+    "precision": 0.2,
+    "recall": 1.0,
+    "skor_top_5": [
+      0.032266458495966696,
+      0.03177805800756621,
+      0.03149801587301587,
+      0.030834914611005692,
+      0.030834914611005692
+    ]
+  },
+  {
+    "id_query": "Q05",
+    "query": "Bagaimana Timnas Indonesia berlatih adu penalti sebelum final melawan Thailand di FIFA ASEAN Cup 2026?",
+    "metode": "BM25",
+    "top_5": [
+      "D39",
+      "D10",
+      "D64",
+      "D58",
+      "D13"
+    ],
+    "dokumen_relevan": [
+      "D46"
+    ],
+    "precision": 0.0,
+    "recall": 0.0,
+    "skor_top_5": [
+      23.091229844444847,
+      23.038714995154333,
+      22.482386816658433,
+      21.528372119236572,
+      21.402343671731618
+    ]
+  },
+  {
+    "id_query": "Q05",
+    "query": "Bagaimana Timnas Indonesia berlatih adu penalti sebelum final melawan Thailand di FIFA ASEAN Cup 2026?",
+    "metode": "Semantic Search",
+    "top_5": [
+      "D46",
+      "D65",
+      "D31",
+      "D72",
+      "D11"
+    ],
+    "dokumen_relevan": [
+      "D46"
+    ],
+    "precision": 0.2,
+    "recall": 1.0,
+    "skor_top_5": [
+      0.8059648275375366,
+      0.785538375377655,
+      0.7600903511047363,
+      0.7599999904632568,
+      0.7343955039978027
+    ]
+  },
+  {
+    "id_query": "Q05",
+    "query": "Bagaimana Timnas Indonesia berlatih adu penalti sebelum final melawan Thailand di FIFA ASEAN Cup 2026?",
+    "metode": "Hybrid Search",
+    "top_5": [
+      "D46",
+      "D58",
+      "D11",
+      "D72",
+      "D65"
+    ],
+    "dokumen_relevan": [
+      "D46"
+    ],
+    "precision": 0.2,
+    "recall": 1.0,
+    "skor_top_5": [
+      0.030886196246139225,
+      0.030776515151515152,
+      0.030536130536130537,
+      0.030330882352941176,
+      0.03021353930031804
+    ]
+  },
+  {
+    "id_query": "Q06",
+    "query": "Dengan siapa PSIM bekerja sama untuk membangun tempat latihan berstandar FIFA?",
+    "metode": "BM25",
+    "top_5": [
+      "D25",
+      "D111",
+      "D75",
+      "D46",
+      "D79"
+    ],
+    "dokumen_relevan": [
+      "D25"
+    ],
+    "precision": 0.2,
+    "recall": 1.0,
+    "skor_top_5": [
+      23.953959561468757,
+      12.656102462926942,
+      12.117497084085128,
+      10.726395356169078,
+      10.321418181142771
+    ]
+  },
+  {
+    "id_query": "Q06",
+    "query": "Dengan siapa PSIM bekerja sama untuk membangun tempat latihan berstandar FIFA?",
+    "metode": "Semantic Search",
+    "top_5": [
+      "D25",
+      "D28",
+      "D105",
+      "D148",
+      "D59"
+    ],
+    "dokumen_relevan": [
+      "D25"
+    ],
+    "precision": 0.2,
+    "recall": 1.0,
+    "skor_top_5": [
+      0.737723708152771,
+      0.5551207065582275,
+      0.5015060305595398,
+      0.4750726521015167,
+      0.419734388589859
+    ]
+  },
+  {
+    "id_query": "Q06",
+    "query": "Dengan siapa PSIM bekerja sama untuk membangun tempat latihan berstandar FIFA?",
+    "metode": "Hybrid Search",
+    "top_5": [
+      "D25",
+      "D75",
+      "D150",
+      "D148",
+      "D17"
+    ],
+    "dokumen_relevan": [
+      "D25"
+    ],
+    "precision": 0.2,
+    "recall": 1.0,
+    "skor_top_5": [
+      0.03278688524590164,
+      0.028373015873015873,
+      0.02715098147128967,
+      0.026736111111111113,
+      0.026470588235294117
+    ]
+  },
+  {
+    "id_query": "Q07",
+    "query": "Berapa skor akhir Persik Kediri melawan Madura United pada pekan keempat BRI Super League 2026/2027?",
+    "metode": "BM25",
+    "top_5": [
+      "D60",
+      "D73",
+      "D43",
+      "D32",
+      "D80"
+    ],
+    "dokumen_relevan": [
+      "D73",
+      "D131"
+    ],
+    "precision": 0.2,
+    "recall": 0.5,
+    "skor_top_5": [
+      26.517245898504893,
+      26.416706367340208,
+      23.88918853158876,
+      23.44140434645329,
+      23.28519149214126
+    ]
+  },
+  {
+    "id_query": "Q07",
+    "query": "Berapa skor akhir Persik Kediri melawan Madura United pada pekan keempat BRI Super League 2026/2027?",
+    "metode": "Semantic Search",
+    "top_5": [
+      "D43",
+      "D80",
+      "D47",
+      "D129",
+      "D73"
+    ],
+    "dokumen_relevan": [
+      "D73",
+      "D131"
+    ],
+    "precision": 0.2,
+    "recall": 0.5,
+    "skor_top_5": [
+      0.8252298831939697,
+      0.7157445549964905,
+      0.7153587341308594,
+      0.7134581804275513,
+      0.7046862840652466
+    ]
+  },
+  {
+    "id_query": "Q07",
+    "query": "Berapa skor akhir Persik Kediri melawan Madura United pada pekan keempat BRI Super League 2026/2027?",
+    "metode": "Hybrid Search",
+    "top_5": [
+      "D43",
+      "D73",
+      "D80",
+      "D60",
+      "D40"
+    ],
+    "dokumen_relevan": [
+      "D73",
+      "D131"
+    ],
+    "precision": 0.2,
+    "recall": 0.5,
+    "skor_top_5": [
+      0.032266458495966696,
+      0.0315136476426799,
+      0.0315136476426799,
+      0.029551337359792925,
+      0.029211087420042643
+    ]
+  },
+  {
+    "id_query": "Q08",
+    "query": "Kapan Timnas Futsal Indonesia bertanding di Futsal Nation Cup 2026?",
+    "metode": "BM25",
+    "top_5": [
+      "D127",
+      "D148",
+      "D11",
+      "D9",
+      "D12"
+    ],
+    "dokumen_relevan": [
+      "D127",
+      "D148"
+    ],
+    "precision": 0.4,
+    "recall": 1.0,
+    "skor_top_5": [
+      35.846042345514356,
+      24.11450648083142,
+      17.220038032942018,
+      14.323367599556054,
+      11.333292488209961
+    ]
+  },
+  {
+    "id_query": "Q08",
+    "query": "Kapan Timnas Futsal Indonesia bertanding di Futsal Nation Cup 2026?",
+    "metode": "Semantic Search",
+    "top_5": [
+      "D127",
+      "D148",
+      "D11",
+      "D18",
+      "D3"
+    ],
+    "dokumen_relevan": [
+      "D127",
+      "D148"
+    ],
+    "precision": 0.4,
+    "recall": 1.0,
+    "skor_top_5": [
+      0.88907790184021,
+      0.8189635276794434,
+      0.7386832237243652,
+      0.7210936546325684,
+      0.7193756103515625
+    ]
+  },
+  {
+    "id_query": "Q08",
+    "query": "Kapan Timnas Futsal Indonesia bertanding di Futsal Nation Cup 2026?",
+    "metode": "Hybrid Search",
+    "top_5": [
+      "D127",
+      "D148",
+      "D11",
+      "D99",
+      "D22"
+    ],
+    "dokumen_relevan": [
+      "D127",
+      "D148"
+    ],
+    "precision": 0.4,
+    "recall": 1.0,
+    "skor_top_5": [
+      0.03278688524590164,
+      0.03225806451612903,
+      0.031746031746031744,
+      0.02964426877470356,
+      0.02862400327131466
+    ]
+  },
+  {
+    "id_query": "Q09",
+    "query": "Bagaimana Persib membalikkan keadaan saat bertandang ke markas Port FC?",
+    "metode": "BM25",
+    "top_5": [
+      "D51",
+      "D55",
+      "D54",
+      "D104",
+      "D56"
+    ],
+    "dokumen_relevan": [
+      "D51",
+      "D53",
+      "D54",
+      "D55",
+      "D56",
+      "D69",
+      "D104"
+    ],
+    "precision": 1.0,
+    "recall": 0.7142857142857143,
+    "skor_top_5": [
+      20.42876914602813,
+      14.86843520279802,
+      13.393019988890766,
+      12.999221262696533,
+      12.059455271054512
+    ]
+  },
+  {
+    "id_query": "Q09",
+    "query": "Bagaimana Persib membalikkan keadaan saat bertandang ke markas Port FC?",
+    "metode": "Semantic Search",
+    "top_5": [
+      "D56",
+      "D55",
+      "D30",
+      "D69",
+      "D4"
+    ],
+    "dokumen_relevan": [
+      "D51",
+      "D53",
+      "D54",
+      "D55",
+      "D56",
+      "D69",
+      "D104"
+    ],
+    "precision": 0.6,
+    "recall": 0.42857142857142855,
+    "skor_top_5": [
+      0.5635584592819214,
+      0.561055600643158,
+      0.5348542928695679,
+      0.5086312890052795,
+      0.5003386735916138
+    ]
+  },
+  {
+    "id_query": "Q09",
+    "query": "Bagaimana Persib membalikkan keadaan saat bertandang ke markas Port FC?",
+    "metode": "Hybrid Search",
+    "top_5": [
+      "D55",
+      "D56",
+      "D54",
+      "D4",
+      "D19"
+    ],
+    "dokumen_relevan": [
+      "D51",
+      "D53",
+      "D54",
+      "D55",
+      "D56",
+      "D69",
+      "D104"
+    ],
+    "precision": 0.6,
+    "recall": 0.42857142857142855,
+    "skor_top_5": [
+      0.03225806451612903,
+      0.03177805800756621,
+      0.030798389007344232,
+      0.029877369007803793,
+      0.029857397504456328
+    ]
+  },
+  {
+    "id_query": "Q10",
+    "query": "Di platform mana pertandingan Arema FC melawan Bhayangkara FC pada pekan keempat bisa ditonton secara daring?",
+    "metode": "BM25",
+    "top_5": [
+      "D92",
+      "D77",
+      "D103",
+      "D106",
+      "D67"
+    ],
+    "dokumen_relevan": [
+      "D74",
+      "D92"
+    ],
+    "precision": 0.2,
+    "recall": 0.5,
+    "skor_top_5": [
+      19.229965619203472,
+      18.234176209995304,
+      17.58663045756794,
+      16.901807860720627,
+      16.257209980003683
+    ]
+  },
+  {
+    "id_query": "Q10",
+    "query": "Di platform mana pertandingan Arema FC melawan Bhayangkara FC pada pekan keempat bisa ditonton secara daring?",
+    "metode": "Semantic Search",
+    "top_5": [
+      "D92",
+      "D77",
+      "D86",
+      "D106",
+      "D35"
+    ],
+    "dokumen_relevan": [
+      "D74",
+      "D92"
+    ],
+    "precision": 0.2,
+    "recall": 0.5,
+    "skor_top_5": [
+      0.7068876028060913,
+      0.7031581401824951,
+      0.7025275230407715,
+      0.6768996715545654,
+      0.638934850692749
+    ]
+  },
+  {
+    "id_query": "Q10",
+    "query": "Di platform mana pertandingan Arema FC melawan Bhayangkara FC pada pekan keempat bisa ditonton secara daring?",
+    "metode": "Hybrid Search",
+    "top_5": [
+      "D92",
+      "D77",
+      "D106",
+      "D103",
+      "D86"
+    ],
+    "dokumen_relevan": [
+      "D74",
+      "D92"
+    ],
+    "precision": 0.2,
+    "recall": 0.5,
+    "skor_top_5": [
+      0.03278688524590164,
+      0.03225806451612903,
+      0.03125,
+      0.031024531024531024,
+      0.03057889822595705
+    ]
+  }
+]
